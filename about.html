@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>著者について - 硝子の朝</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #faf9f7;
+            --text-primary: #2c2c2c;
+            --text-secondary: #5a5a5a;
+            --text-tertiary: #8a8a8a;
+            --accent: #7d8471;
+            --border: #e8e6e2;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 16px; }
+        body {
+            font-family: 'Shippori Mincho', serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 2;
+            min-height: 100vh;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            pointer-events: none;
+            opacity: 0.025;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            z-index: 1000;
+        }
+        header {
+            padding: 4rem 2rem 2rem;
+            text-align: center;
+        }
+        .site-title {
+            font-size: 1.75rem;
+            font-weight: 400;
+            letter-spacing: 0.3em;
+            margin-bottom: 0.5rem;
+        }
+        .site-title a {
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .site-title a:hover { color: var(--accent); }
+        .site-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--text-tertiary);
+            letter-spacing: 0.1em;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            padding: 1rem 2rem;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin: 2rem auto 0;
+            max-width: 500px;
+        }
+        nav a {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            letter-spacing: 0.2em;
+            transition: color 0.3s ease;
+        }
+        nav a:hover { color: var(--accent); }
+        main {
+            max-width: 580px;
+            margin: 0 auto;
+            padding: 3rem 2rem 4rem;
+        }
+        h1 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            text-align: center;
+            margin-bottom: 2rem;
+            letter-spacing: 0.1em;
+        }
+        .about-text {
+            font-size: 0.95rem;
+            line-height: 2.2;
+            color: var(--text-secondary);
+        }
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 600px) {
+            header { padding: 3rem 1.5rem 1.5rem; }
+            .site-title { font-size: 1.4rem; }
+            nav { gap: 2rem; }
+            main { padding: 2rem 1.5rem 3rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="site-title"><a href="index.html">硝子の朝</a></h1>
+        <p class="site-subtitle">essays on the quiet hours</p>
+    </header>
+
+    <nav>
+        <a href="index.html">随筆</a>
+        <a href="about.html">著者</a>
+    </nav>
+
+    <main>
+        <h1>著者について</h1>
+        
+        <div class="about-text">
+            <p>
+                静かな時間に、ふと浮かんだことを書き留めています。
+            </p>
+            <p>
+                日々の暮らしの中で見つけた小さな発見、季節の移ろい、
+                本を読んで考えたこと。そんなことを、ゆっくりと言葉にしています。
+            </p>
+            <p>
+                — あなたの名前
+            </p>
+        </div>
+    </main>
+</body>
+</html>
